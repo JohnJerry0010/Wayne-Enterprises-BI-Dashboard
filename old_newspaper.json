@@ -1,0 +1,27 @@
+{
+    "name": "Old Newspaper",
+    "dataColors": [
+      "#1A1A1A", "#555555", "#777777", "#999999", "#D4AF37", "#B8860B", "#A9A9A9"
+    ],
+    "background": "#FFFFFF",
+    "foreground": "#1A1A1A",
+    "tableAccent": "#D4AF37",
+    "visualStyles": {
+      "*": {
+        "*": [
+          {
+            "fontFamily": "Georgia",
+            "fontSize": 12,
+            "color": "#1A1A1A"
+          }
+        ]
+      }
+    },
+    "textClasses": {
+      "title": { "fontFace": "Georgia", "color": "#1A1A1A" },
+      "header": { "fontFace": "Georgia", "color": "#1A1A1A" },
+      "label": { "fontFace": "Georgia", "color": "#1A1A1A" },
+      "callout": { "fontFace": "Georgia", "color": "#1A1A1A" }
+    }
+  }
+  
